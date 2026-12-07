@@ -178,6 +178,14 @@ export default defineConfig({
   head: [
     ["link", { rel: "icon", href: "/icon/logo.png" }],
     ["link", { rel: "apple-touch-icon", href: "/icon/logo.png" }],
+    [
+      "script",
+      {
+        defer: "",
+        src: "https://analytics.bosheng.online/tracker.js",
+        "data-site": "665a19eb-e616-4e89-9d51-9e05b281f7c8",
+      },
+    ],
   ],
   cleanUrls: true,
   ignoreDeadLinks: true,
